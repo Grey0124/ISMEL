@@ -1,0 +1,38 @@
+# Environment and Configuration
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.coverage
+
+# IDE and Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Package Build Artifacts
+src/medical_graph_rag.egg-info/
+dist/
+build/
+*.egg-info/
+
+# Application Cache and Data
+embedding_cache/
+semantic_cache_index/
+~/.cache/
+.langchain.db
+.my_semantic_cache.db
+my_cache/
+
+# Generated Output
+output/
+.markdownlint.json
