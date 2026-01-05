@@ -1,0 +1,443 @@
+[
+  {
+    "title": "Integrative Approaches to Cancer Immunotherapy.",
+    "abstract": "Cancer immunotherapy aims to arm patients with cancer-fighting immunity. Many new cancer-specific immunotherapeutic drugs have gained approval in the past several years, demonstrating immunotherapy's efficacy and promise as an anticancer modality. Despite these successes, several outstanding questions remain for cancer immunotherapy, including how to make immunotherapy more efficacious in a broader range of cancer types and patients, and how to predict which patients will respond or not respond to therapy. We present a case for integrative systems approaches that will answer these questions. This involves applying mechanistic and statistical modeling, establishing consistent and widely adopted experimental tools to generate systems-level data, and creating sustained mechanisms of support. If implemented, these approaches will lead to major advances in cancer treatment.",
+    "metadata": {
+      "pmid": "31311655",
+      "journal": "Trends in cancer",
+      "year": "2019"
+    }
+  },
+  {
+    "title": "Immunotherapy and Prevention of Pancreatic Cancer.",
+    "abstract": "Pancreatic cancer is the third-leading cause of cancer mortality in the USA, recently surpassing breast cancer. A key component of pancreatic cancer's lethality is its acquired immune privilege, which is driven by an immunosuppressive microenvironment, poor T cell infiltration, and a low mutational burden. Although immunotherapies such as checkpoint blockade or engineered T cells have yet to demonstrate efficacy, a growing body of evidence suggests that orthogonal combinations of these and other strategies could unlock immunotherapy in pancreatic cancer. In this Review article, we discuss promising immunotherapies currently under investigation in pancreatic cancer and provide a roadmap for the development of prevention vaccines for this and other cancers.",
+    "metadata": {
+      "pmid": "29860986",
+      "journal": "Trends in cancer",
+      "year": "2018"
+    }
+  },
+  {
+    "title": "Cancer immunotherapy by γδ T cells.",
+    "abstract": "The premise of cancer immunotherapy is that cancers are specifically visible to an immune system tolerized to healthy self. The promise of cancer immunotherapy is that immune effector mechanisms and immunological memory can jointly eradicate cancers and inoperable metastases and de facto vaccinate against recurrence. For some patients with hitherto incurable diseases, including metastatic melanoma, this promise is being realized by game-changing immunotherapies based on αβ T cells. Today's challenges are to bring benefit to greater numbers of patients of diverse ethnicities, target more cancer types, and achieve a cure while incurring fewer adverse events. In meeting those challenges, specific benefits may be offered by γδ T cells, which compose a second T cell lineage with distinct recognition capabilities and functional traits that bridge innate and adaptive immunity. γδ T cell-based clinical trials, including off-the-shelf adoptive cell therapy and agonist antibodies, are yielding promising results, although identifiable problems remain. In addressing those problems, we advocate that immunotherapies be guided by the distinctive biology of γδ T cells, as elucidated by ongoing research.",
+    "metadata": {
+      "pmid": "39361750",
+      "journal": "Science (New York, N.Y.)",
+      "year": "2024"
+    }
+  },
+  {
+    "title": "Cancer Immunotherapy-An Overview.",
+    "abstract": "Immunotherapy has had a profound impact on how we treat cancer. Immunotherapy takes advantage of the body's immune system to combat the disease and is considered as one of the pillars of cancer care together with chemotherapy, radiation therapy, and surgery. This introductory chapter provides a brief overview of the different types of cancer immunotherapies currently available, their mechanisms of action, and the benefits and potential side effects. Despite the success of these emerging therapies, resistance remains a genuine concern. Thus, mechanisms of resistance to immunotherapy are also briefly discussed. In addition, an overview of the various combination therapies such as chemotherapy, radiation therapy, and targeted therapy, that are currently used in combination with cancer immunotherapy, is presented. Finally, the chapter highlights how a \"Team Medicine\" approach could enable all eligible cancer patients to receive this promising treatment to treat their respective cancer types. More, detailed information regarding the different immunotherapies as well as their combinations when applicable in different cancers is discussed in the ensuing chapters dedicated to individual cancer type.",
+    "metadata": {
+      "pmid": "40847226",
+      "journal": "Cancer treatment and research",
+      "year": "2025"
+    }
+  },
+  {
+    "title": "Role of Immunotherapy in Triple-Negative Breast Cancer.",
+    "abstract": "Immune checkpoint inhibitors (ICIs) have led to durable clinical remissions in many metastatic cancers. However, the single-agent efficacy of ICIs in breast cancer is low, including in triple-negative breast cancer (TNBC), which has several key characteristics that enhance ICI responses. Strategies to improve anticancer immune responses in TNBC are urgently needed to extend survival for patients with metastatic disease. This review presents ICI monotherapy response rates and discusses combination strategies with chemotherapy, targeted therapies, and novel immunotherapies. It concludes with a summary of immunotherapy biomarkers in TNBC and a call to action for future directions of research critical to advancing the efficacy of immunotherapy for patients with TNBC.",
+    "metadata": {
+      "pmid": "32259782",
+      "journal": "Journal of the National Comprehensive Cancer Network : JNCCN",
+      "year": "2020"
+    }
+  },
+  {
+    "title": "Mouse Models for Cancer Immunotherapy Research.",
+    "abstract": "Immunotherapy has revolutionized cancer therapy, largely attributed to the success of immune-checkpoint blockade. However, there are subsets of patients across multiple cancers who have not shown robust responses to these agents. A major impediment to progress in the field is the availability of faithful mouse models that recapitulate the complexity of human malignancy and immune contexture within the tumor microenvironment. These models are urgently needed across all malignancies to interrogate and predict antitumor immune responses and therapeutic efficacy in clinical trials. Herein, we seek to review pros and cons of different cancer mouse models, and how they can be used as platforms to predict efficacy and resistance to cancer immunotherapies.<b>Significance:</b> Although immunotherapy has shown substantial benefit in the treatment of a variety of malignancies, a key hurdle toward the advancement of these therapies is the availability of immunocompetent preclinical mouse models that recapitulate human disease. Here, we review the evolution of preclinical mouse models and their utility as coclinical platforms for mechanistic interrogation of cancer immunotherapies. <i>Cancer Discov; 8(11); 1358-65. ©2018 AACR.</i>",
+    "metadata": {
+      "pmid": "30309862",
+      "journal": "Cancer discovery",
+      "year": "2018"
+    }
+  },
+  {
+    "title": "Cancer Vaccines: Toward the Next Breakthrough in Cancer Immunotherapy.",
+    "abstract": "Until now, three types of well-recognized cancer treatments have been developed, i.e., surgery, chemotherapy, and radiotherapy; these either remove or directly attack the cancer cells. These treatments can cure cancer at earlier stages but are frequently ineffective for treating cancer in the advanced or recurrent stages. Basic and clinical research on the tumor microenvironment, which consists of cancerous, stromal, and immune cells, demonstrates the critical role of antitumor immunity in cancer development and progression. Cancer immunotherapies have been proposed as the fourth cancer treatment. In particular, clinical application of immune checkpoint inhibitors, such as anti-CTLA-4 and anti-PD-1/PD-L1 antibodies, in various cancer types represents a major breakthrough in cancer therapy. Nevertheless, accumulating data regarding immune checkpoint inhibitors demonstrate that these are not always effective but are instead only effective in limited cancer populations. Indeed, several issues remain to be solved to improve their clinical efficacy; these include low cancer cell antigenicity and poor infiltration and/or accumulation of immune cells in the cancer microenvironment. Therefore, to accelerate the further development of cancer immunotherapies, more studies are necessary. In this review, we will summarize the current status of cancer immunotherapies, especially cancer vaccines, and discuss the potential problems and solutions for the next breakthrough in cancer immunotherapy.",
+    "metadata": {
+      "pmid": "33282961",
+      "journal": "Journal of immunology research",
+      "year": "2020"
+    }
+  },
+  {
+    "title": "The Role of Immunotherapy in Pancreatic Cancer.",
+    "abstract": "Pancreatic adenocarcinoma remains one of the most lethal cancers globally, with a significant need for improved therapeutic options. While the recent breakthroughs of immunotherapy through checkpoint inhibitors have dramatically changed treatment paradigms in other malignancies based on considerable survival benefits, this is not so for pancreatic cancer. Chemotherapies with modest benefits are still the cornerstone of advanced pancreatic cancer treatment. Pancreatic cancers are inherently immune-cold tumors and have been largely refractory to immunotherapies in clinical trials. Understanding and overcoming the current failures of immunotherapy through elucidating resistance mechanisms and developing novel therapeutic approaches are essential to harnessing the potential durable benefits of immune-modulating therapy in pancreatic cancer patients.",
+    "metadata": {
+      "pmid": "36290818",
+      "journal": "Current oncology (Toronto, Ont.)",
+      "year": "2022"
+    }
+  },
+  {
+    "title": "Immunotherapy in Anal Cancer.",
+    "abstract": "The incidence and mortality of squamous cell carcinoma of the anus has been gradually increasing globally over the last few decades. The evolution of different modalities, including immunotherapies, has changed the treatment paradigm of metastatic anal cancers. Chemotherapy, radiation therapy, and immune-modulating therapies form the backbone of treatment of anal cancer in various stages. Most anal cancers are linked to high-risk human papilloma virus (HPV) infections. HPV oncoproteins E6 and E7 are responsible for an anti-tumor immune response triggering the recruitment of tumor-infiltrating lymphocytes. This has led to the development and utilization of immunotherapy in anal cancers. Current research in anal cancer is moving forward to discover ways to incorporate immunotherapy in the treatment sequencing in various stages of anal cancers. Immune checkpoint inhibitors alone or in combination, adoptive cell therapy, and vaccines are the areas of active investigations in anal cancer in both locally advanced and metastatic settings. Immunomodulating properties of non-immunotherapies are incorporated to enhance immune checkpoint inhibitors' effectiveness in some of the clinical trials. The aim of this review is to summarize the potential role of immunotherapy in anal squamous cell cancers and future directions.",
+    "metadata": {
+      "pmid": "37232801",
+      "journal": "Current oncology (Toronto, Ont.)",
+      "year": "2023"
+    }
+  },
+  {
+    "title": "Cancer immunoediting and resistance to T cell-based immunotherapy.",
+    "abstract": "Anticancer immunotherapies involving the use of immune-checkpoint inhibitors or adoptive cellular transfer have emerged as new therapeutic pillars within oncology. These treatments function by overcoming or relieving tumour-induced immunosuppression, thereby enabling immune-mediated tumour clearance. While often more effective and better tolerated than traditional and targeted therapies, many patients have innate or acquired resistance to immunotherapies. Cancer immunoediting is the process whereby the immune system can both constrain and promote tumour development, which proceeds through three phases termed elimination, equilibrium and escape. Throughout these phases, tumour immunogenicity is edited, and immunosuppressive mechanisms that enable disease progression are acquired. The mechanisms of resistance to immunotherapy seem to broadly overlap with those used by cancers as they undergo immunoediting to evade detection by the immune system. In this Review, we discuss how a deeper understanding of the mechanisms underlying the cancer immunoediting process can provide insight into the development of resistance to immunotherapies and the strategies that can be used to overcome such resistance.",
+    "metadata": {
+      "pmid": "30523282",
+      "journal": "Nature reviews. Clinical oncology",
+      "year": "2019"
+    }
+  },
+  {
+    "title": "Immunotherapy for Ovarian Cancer: Disappointing or Promising?",
+    "abstract": "Ovarian cancer, one of the deadliest malignancies, lacks effective treatment, despite advancements in surgical techniques and chemotherapy. Thus, new therapeutic approaches are imperative to improving treatment outcomes. Immunotherapy, which has demonstrated considerable success in managing various cancers, has already found its place in clinical practice. This review aims to provide an overview of ovarian tumor immunotherapy, including its basics, key strategies, and clinical research data supporting its potential. In particular, this discussion highlights promising strategies such as checkpoint inhibitors, vaccines, and pericyte transfer, both individually and in combination. However, the advancement of new immunotherapies necessitates large controlled randomized trials, which will undoubtedly shape the future of ovarian cancer treatment.",
+    "metadata": {
+      "pmid": "38232985",
+      "journal": "Molecular pharmaceutics",
+      "year": "2024"
+    }
+  },
+  {
+    "title": "Antigen presentation in cancer - mechanisms and clinical implications for immunotherapy.",
+    "abstract": "Over the past decade, the emergence of effective immunotherapies has revolutionized the clinical management of many types of cancers. However, long-term durable tumour control is only achieved in a fraction of patients who receive these therapies. Understanding the mechanisms underlying clinical response and resistance to treatment is therefore essential to expanding the level of clinical benefit obtained from immunotherapies. In this Review, we describe the molecular mechanisms of antigen processing and presentation in tumours and their clinical consequences. We examine how various aspects of the antigen-presentation machinery (APM) shape tumour immunity. In particular, we discuss genomic variants in HLA alleles and other APM components, highlighting their influence on the immunopeptidomes of both malignant cells and immune cells. Understanding the APM, how it is regulated and how it changes in tumour cells is crucial for determining which patients will respond to immunotherapy and why some patients develop resistance. We focus on recently discovered molecular and genomic alterations that drive the clinical outcomes of patients receiving immune-checkpoint inhibitors. An improved understanding of how these variables mediate tumour-immune interactions is expected to guide the more precise administration of immunotherapies and reveal potentially promising directions for the development of new immunotherapeutic approaches.",
+    "metadata": {
+      "pmid": "37328642",
+      "journal": "Nature reviews. Clinical oncology",
+      "year": "2023"
+    }
+  },
+  {
+    "title": "Nano-Enhanced Cancer Immunotherapy: Immunology Encounters Nanotechnology.",
+    "abstract": "Cancer immunotherapy utilizes the immune system to fight cancer and has already moved from the laboratory to clinical application. However, and despite excellent therapeutic outcomes in some hematological and solid cancers, the regular clinical use of cancer immunotherapies reveals major limitations. These include the lack of effective immune therapy options for some cancer types, unresponsiveness to treatment by many patients, evolving therapy resistance, the inaccessible and immunosuppressive nature of the tumor microenvironment (TME), and the risk of potentially life-threatening immune toxicities. Given the potential of nanotechnology to deliver, enhance, and fine-tune cancer immunotherapeutic agents, the combination of cancer immunotherapy with nanotechnology can overcome some of these limitations. In this review, we summarize innovative reports and novel strategies that successfully combine nanotechnology and cancer immunotherapy. We also provide insight into how nanoparticular combination therapies can be used to improve therapy responsiveness, to reduce unwanted toxicity, and to overcome adverse effects of the TME.",
+    "metadata": {
+      "pmid": "32942725",
+      "journal": "Cells",
+      "year": "2020"
+    }
+  },
+  {
+    "title": "Immunotherapy of gastric cancer: Past, future perspective and challenges.",
+    "abstract": "Gastric cancer is considered as the third leading cause of deaths and the fifth most common cancers worldwide. Common treatment approaches include chemotherapy, radiation, gastric resection and targeted therapies. The emergence of gastric cancer immunotherapy has already shown some promising results and have altered the therapeutic procedures. Now, different combination therapies as well as novel immunotherapies targeting new molecules have been proposed. Despite ongoing investigations on the therapeutic options and significant advancements in this regard, the disease is poorly prognosed. In fact, limited therapeutic options and delayed diagnosis lead to the progression, dissemination and metastasis of the disease. Current immunotherapies are mostly based on cytotoxic immunocytes, monoclonal antibodies and gene transferred vaccines. The use of Immune checkpoint inhibitors (ICIs) have grown rapidly. In this review, we aimed to explore perspective and progression of different approaches of immunotherapy in the treatment of GC and the clinical outcomes reported so far. We also summarized the tumor immunosurveillance and tumor immunoescape.",
+    "metadata": {
+      "pmid": "33422778",
+      "journal": "Pathology, research and practice",
+      "year": "2021"
+    }
+  },
+  {
+    "title": "Trained immunity inducers in cancer immunotherapy.",
+    "abstract": "While most of the cancer immunotherapy strategies engage adaptive immunity, especially tumor-associated T cells, the small fraction of responding patients and types of cancers amenable, and the possibility of severe adverse effects limit its usage. More effective and general interventions are urgently needed. Recently, a de facto innate immune memory, termed 'trained immunity', has become a new research focal point, and promises to be a powerful tool for achieving long-term therapeutic benefits against cancers. Trained immunity-inducing agents such as BCG and fungal glucan have been shown to be able to avert the suppressive tumor microenvironment (TME), enhance T cell responses, and eventually lead to tumor regression. Here, we review the current understating of trained immunity induction and highlight the critical roles of emergency granulopoiesis, interferon γ and tissue-specific induction. Preclinical and clinical studies that have exploited trained immunity inducers for cancer immunotherapy are summarized, and repurposed trained immunity inducers from other fields are proposed. We also outline the challenges and opportunities for trained immunity in future cancer immunotherapies. We envisage that more effective cancer vaccines will combine the induction of trained immunity with T cell therapies.",
+    "metadata": {
+      "pmid": "39081326",
+      "journal": "Frontiers in immunology",
+      "year": "2024"
+    }
+  },
+  {
+    "title": "The Role of Telomerase in Breast Cancer's Response to Therapy.",
+    "abstract": "Currently, breast cancer appears to be the most widespread cancer in the world and the most common cause of cancer deaths. This specific type of cancer affects women in both developed and developing countries. Prevention and early diagnosis are very important factors for good prognosis. A characteristic feature of cancer cells is the ability of unlimited cell division, which makes them immortal. Telomeres, which are shortened with each cell division in normal cells, are rebuilt in cancer cells by the enzyme telomerase, which is expressed in more than 85% of cancers (up to 100% of adenocarcinomas, including breast cancer). Telomerase may have different functions that are related to telomeres or unrelated. It has been shown that high activity of the enzyme in cancer cells is associated with poor cell sensitivity to therapies. Therefore, telomerase has become a potential target for cancer therapies. The low efficacy of therapies has resulted in the search for new combined and more effective therapeutic methods, including the involvement of telomerase inhibitors and telomerase-targeted immunotherapy.",
+    "metadata": {
+      "pmid": "36361634",
+      "journal": "International journal of molecular sciences",
+      "year": "2022"
+    }
+  },
+  {
+    "title": "Rationale for LDH-targeted cancer immunotherapy.",
+    "abstract": "Immunotherapies have significantly improved the survival of patients in many cancers over the last decade. However, primary and secondary resistances are encountered in most patients. Unravelling resistance mechanisms to cancer immunotherapies is an area of active investigation. Elevated levels of circulating enzyme lactate dehydrogenase (LDH) have been historically considered in oncology as a marker of bad prognosis, usually attributed to elevated tumour burden and cancer metabolism. Recent evidence suggests that elevated LDH levels could be independent from tumour burden and contain a negative predictive value, which could help in guiding treatment strategies in immuno-oncology. In this review, we decipher the rationale supporting the potential of LDH-targeted therapeutic strategies to tackle the direct immunosuppressive effects of LDH on a wide range of immune cells, and enhance the survival of patients treated with cancer immunotherapies.",
+    "metadata": {
+      "pmid": "36657325",
+      "journal": "European journal of cancer (Oxford, England : 1990)",
+      "year": "2023"
+    }
+  },
+  {
+    "title": "Advancing immunotherapy in gastroesophageal cancer through rational combinations and biomarkers.",
+    "abstract": "The impact of checkpoint inhibitors on gastroesophageal cancer treatment has been tremendous in the last 2 years. KEYNOTE-590, CHECKMATE 649 and CheckMate 648 are landmark trials that have introduced immunotherapy to the field as first-line therapy, leading to a paradigm change for advanced esophageal and gastric cancer. Chemotherapy in combination with immunotherapy is now the standard of care for first-line treatment of locally advanced or metastatic adenocarcinoma of the esophagus, esophagogastric junction and stomach. Several new targets and treatments are available for gastroesophageal cancer that are based on the characterization of cancer cells and the tumor microenvironment. Biomarker-based therapy selection is critical to optimize outcomes and minimize toxicities, as well as give insight into the optimal timing and sequence of a patient's treatment course.",
+    "metadata": {
+      "pmid": "37291863",
+      "journal": "Immunotherapy",
+      "year": "2023"
+    }
+  },
+  {
+    "title": "Evaluation of immunotherapy efficacy in gynecologic cancer.",
+    "abstract": "Various immunotherapies have demonstrated remarkable success over the past few decades, and have been approved for the treatment of different cancer types. However, patient responses to immunotherapy are variable, and approximately 50% of cases are refractory to these agents. Tumor biomarker-based stratification of cases may therefore help identify subpopulations that are sensitive/resistant to immunotherapy; it may also improve prediction of response in various cancers including gynecologic cancer. These biomarkers include the tumor mutational burden, microsatellite instability, mismatch repair deficiency, T cell-inflamed gene expression profile, programmed cell death protein 1 ligand 1, tumor-infiltrating lymphocytes, and numerous other genomic alterations. Future directions in the treatment of gynecologic cancer include the utilization of these biomarkers to select ideal candidates. This review focused on recent advances in the predictive ability of molecular biomarkers in patients with gynecologic cancer who undergo immunotherapy. The most recent developments in combined immunotherapy and targeted therapy strategies and novel immune interventions against gynecologic cancers have also been discussed.",
+    "metadata": {
+      "pmid": "36793735",
+      "journal": "Frontiers in immunology",
+      "year": "2023"
+    }
+  },
+  {
+    "title": "Targeted cancer immunotherapy with genetically engineered oncolytic Salmonella typhimurium.",
+    "abstract": "Conventional chemotherapies have some limitations, including the lack of selectivity, high toxicity to normal tissues, multidrug resistance, and tumor relapse. Recently, great progress was made in immunotherapies for anticancer research, with bacteria-mediated cancer therapy one of the most promising approaches among them. Attenuated Salmonella have very specific targeting to various solid cancers, making them ideal vectors for the delivery and expression of immunostimulators. They have native bacterial immunogenicity and induce strong anticancer immunity in vivo. In this review, the recent advances in Salmonella-mediated cancer immunotherapies and the related mechanisms of Salmonella-based cancer therapies are summarized.",
+    "metadata": {
+      "pmid": "31666180",
+      "journal": "Cancer letters",
+      "year": "2020"
+    }
+  },
+  {
+    "title": "CRISPR/Cas9 screening: unraveling cancer immunotherapy's 'Rosetta Stone'.",
+    "abstract": "Clustered regularly interspaced palindromic repeats (CRISPR)-based technology, a powerful toolset for the unbiased functional genomic screening of biological processes, has facilitated several scientific breakthroughs in the biomedical field. Cancer immunotherapy has advanced the treatment of numerous malignancies that previously had restricted treatment options or unfavorable outcomes. In the realm of cancer immunotherapy, the application of CRISPR/CRISPR-associated protein 9 (Cas9)-based genetic perturbation screening has enabled the identification of genes, biomarkers, and signaling pathways that govern various cancer immunoreactivities, as well as the development of effective immunotherapeutic targets. In this review, we summarize the advances in CRISPR/Cas9-based screening for cancer immunotherapy and outline the immunotherapeutic targets identified via CRISPR screening based on cancer-type classification.",
+    "metadata": {
+      "pmid": "38763850",
+      "journal": "Trends in molecular medicine",
+      "year": "2024"
+    }
+  },
+  {
+    "title": "Pediatric Cancer Immunotherapy and Potential for Impact on Fertility: A Need for Evidence-Based Guidance.",
+    "abstract": "The use of immunotherapies for the treatment of cancer in children, adolescents, and young adults has become common. As the use of immunotherapy has expanded, including in earlier lines of therapy, it has become evident that several aspects of how these immunotherapies impact longer-term outcomes among survivors are understudied. Traditional cancer therapies like alkylating and platin agents carry the greatest risk of infertility, but little is known about the impact of novel immunotherapies on fertility. This topic is of great interest to patients, patient advocates, and clinicians. In this article, we review immunotherapeutic agents used to treat childhood and young adult cancers and discuss potential mechanisms by which they may impact fertility based on the known interplay between the immune system and reproductive organs. We highlight the relative paucity of high-quality literature examining these late effects. We discuss interventions to optimize fertility preservation (FP) for our patients. Conducting longitudinal, collaborative, and prospective research on the fertility outcomes of pediatric and young adult patients with cancer who receive immunotherapy is critical to learn how to effectively counsel our patients on long-term fertility outcomes and indications for FP procedures. Collection of patient-level data will be necessary to draft evidence-based guidelines on which providers can make therapy recommendations.",
+    "metadata": {
+      "pmid": "38866240",
+      "journal": "Transplantation and cellular therapy",
+      "year": "2024"
+    }
+  },
+  {
+    "title": "Autophagy in cancer immunotherapy: Perspective on immune evasion and cell death interactions.",
+    "abstract": "Both the innate and adaptive immune systems work together to produce immunity. Cancer immunotherapy is a novel approach to tumor suppression that has arisen in response to the ineffectiveness of traditional treatments like radiation and chemotherapy. On the other hand, immune evasion can diminish immunotherapy's efficacy. There has been a lot of focus in recent years on autophagy and other underlying mechanisms that impact the possibility of cancer immunotherapy. The primary feature of autophagy is the synthesis of autophagosomes, which engulf cytoplasmic components and destroy them by lysosomal degradation. The planned cell death mechanism known as autophagy can have opposite effects on carcinogenesis, either increasing or decreasing it. It is autophagy's job to maintain the balance and proper functioning of immune cells like B cells, T cells, and others. In addition, autophagy controls whether macrophages adopt the immunomodulatory M1 or M2 phenotype. The ability of autophagy to control the innate and adaptive immune systems is noteworthy. Interleukins and chemokines are immunological checkpoint chemicals that autophagy regulates. Reducing antigen presentation to induce immunological tolerance is another mechanism by which autophagy promotes cancer survival. Therefore, targeting autophagy is of importance for enhancing potential of cancer immunotherapy.",
+    "metadata": {
+      "pmid": "38583651",
+      "journal": "Cancer letters",
+      "year": "2024"
+    }
+  },
+  {
+    "title": "Wound healing in cancer patients under immunotherapy.",
+    "abstract": "This comprehensive review examines the impact of cancer immunotherapies on wound healing, focusing on recent clinical evidence. While most cancer patients on immunotherapy heal surgical and accidental wounds without significant impairment, immune system alterations can sometimes delay healing or cause unique wound pathologies. Neoadjuvant immunotherapy before complex surgeries has shown higher wound complication rates in some cohorts, suggesting careful patient selection is needed. Immune checkpoint inhibitors don't typically increase general surgical complication rates, offering reassurance for most procedures. However, immunotherapy can directly cause wounds through immune-related adverse events like bullous pemphigoid or pyoderma gangrenosum, requiring specialized management. For malignant wounds, immunotherapy offers potential benefits by treating the underlying cancer. Management strategies include preoperative planning, careful surgical technique, close postoperative monitoring, and multidisciplinary collaboration. Despite adding complexity to wound healing, immunotherapy's cancer control benefits typically outweigh risks. With appropriate strategies and vigilance for impaired healing or unusual wound presentations, most patients can undergo surgery safely while continuing immunotherapy. Further research is needed to develop evidence-based guidelines for perioperative immunotherapy management.",
+    "metadata": {
+      "pmid": "40576185",
+      "journal": "International journal of surgery (London, England)",
+      "year": "2025"
+    }
+  },
+  {
+    "title": "Synthetic and biological nanoparticles for cancer immunotherapy.",
+    "abstract": "Cancer is becoming the main public health problem globally. Conventional chemotherapy approaches are slowly being replaced or complemented by new therapies that avoid the loss of healthy tissue, limit off-targets, and eradicate cancer cells. Immunotherapy is nowadays an important strategy for cancer treatment, that uses the host's anti-tumor response by activating the immune system and increasing the effector cell number, while, minimizing cancer's immune-suppressor mechanisms. Its efficacy is still limited by poor therapeutic targeting, low immunogenicity, antigen presentation deficiency, impaired T-cell trafficking and infiltration, heterogeneous microenvironment, multiple immune checkpoints and unwanted side effects, which could benefit from improved delivery systems, able to release immunotherapeutic agents to tumor microenvironment and immune cells. Nanoparticles (NPs) for immunotherapy (Nano-IT), have a huge potential to solve these limitations. Natural and/or synthetic, targeted and/or stimuli-responsive nanoparticles can be used to deliver immunotherapeutic agents in their native conformations to the site of interest to enhance their antitumor activity. They can also be used as co-adjuvants that enhance the activity of IT effector cells. These nanoparticles can be engineered in the natural context of cell-derived extracellular vesicles (EVs) or exosomes or can be fully synthetic. In this review, a detailed SWOT analysis is done through the comparison of engineered-synthetic and naturaly-derived nanoparticles in terms of their current and future use in cancer immunotherapy.",
+    "metadata": {
+      "pmid": "39441658",
+      "journal": "Biomaterials science",
+      "year": "2024"
+    }
+  },
+  {
+    "title": "Lactylation: The metabolic accomplice shaping cancer's response to radiotherapy and immunotherapy.",
+    "abstract": "Protein lactylation, an emerging post-translational modification, is providing new insights into tumor biology and challenging our current understanding of cancer mechanisms. Our review illuminates the intricate roles of lactylation in carcinogenesis, tumor progression, and therapeutic responses, positioning it as a critical linchpin connecting metabolic reprogramming, epigenetic modulation, and treatment outcomes. We provide an in-depth analysis of lactylation's molecular mechanisms and its far-reaching impact on cell cycle regulation, immune evasion strategies, and therapeutic resistance within the complex tumor microenvironment. Notably, this review dissects the paradoxical nature of lactylation in cancer immunotherapy and radiotherapy. While heightened lactylation can foster immune suppression and radioresistance, strategically targeting lactylation cascades opens innovative avenues for amplifying the efficacy of current treatment paradigms. We critically evaluate lactylation's potential as a robust diagnostic and prognostic biomarker and explore frontier therapeutic approaches targeting lactylation. The synergistic integration of multi-omics data and artificial intelligence in lactylation research is catalyzing significant strides towards personalized cancer management. This review not only consolidates current knowledge but also charts a course for future investigations. Key research imperatives include deciphering tumor-specific lactylation signatures, optimizing synergistic strategies combining lactylation modulation with immune checkpoint inhibitors and radiotherapy, and comprehensively assessing the long-term physiological implications of lactylation intervention. As our understanding of lactylation's pivotal role in tumor biology continues to evolve, this burgeoning field promises to usher in transformative advancements in cancer diagnosis, treatment modalitie.",
+    "metadata": {
+      "pmid": "39864560",
+      "journal": "Ageing research reviews",
+      "year": "2025"
+    }
+  },
+  {
+    "title": "Advancements in cellular immunotherapy: overcoming resistance in lung and colorectal cancer.",
+    "abstract": "Immunotherapy has revolutionized cancer treatment, offering hope for patients with otherwise treatment-resistant tumors. Among the most promising approaches are cellular therapies, particularly chimeric antigen receptor T-cell (CAR-T) therapy, which has shown remarkable success in hematologic malignancies. However, the application of these therapies to solid tumors, such as lung and colorectal cancers, has faced significant challenges. Tumor resistance mechanisms-ranging from immune evasion, antigen loss, and immune checkpoint upregulation, to tumor microenvironment immunosuppression-remain major obstacles. This mini-review highlights the latest advancements in tumor immunotherapy, with a focus on cellular therapies, and addresses the resistance mechanisms that hinder their effectiveness in lung and colorectal cancers. We examine the evolution of CAR-T cell therapy, as well as the potential of engineered natural killer (NK) cells and macrophages in solid tumor treatment. The review also explores cutting-edge strategies aimed at overcoming resistance, including combination therapies, gene editing technologies, and nanotechnology for targeted drug delivery. By discussing the molecular, cellular, and microenvironmental factors contributing to resistance, we aim to provide a comprehensive overview of how these challenges can be overcome, paving the way for more effective, personalized immunotherapies in lung and colorectal cancer treatment.",
+    "metadata": {
+      "pmid": "39975543",
+      "journal": "Frontiers in immunology",
+      "year": "2025"
+    }
+  },
+  {
+    "title": "Immunotherapy for Gynecologic Cancer: Current Applications and Future Directions.",
+    "abstract": "The role of the immune system in the development of cancer has been a subject of ongoing clinical investigation in recent years. Emerging data demonstrate that tumorigenesis resulting in ovarian, uterine, and cervical cancers is a consequence of impaired host immune responses to cancerous cells. Leveraging the immune system through the use of immune checkpoint inhibitors, therapeutic vaccine therapy, and adoptive cell transfer presents a profound opportunity to revolutionize cancer treatment. This review will encompass the role of the immune system in development of gynecologic cancers and highlight recent data regarding immunotherapy applications in ovarian, uterine, and cervical cancers.",
+    "metadata": {
+      "pmid": "31833846",
+      "journal": "Clinical obstetrics and gynecology",
+      "year": "2020"
+    }
+  },
+  {
+    "title": "Advances in clinical immunotherapy for gastric cancer.",
+    "abstract": "Gastric cancer (GC) is one of the most malignant human cancers with increasing incidence worldwide, ranking among the top five malignant tumors worldwide in terms of incidence and mortality. The clinical efficacy of conventional therapies is limited, and the median overall survival (mOS) for advanced-stage gastric cancer is only about 8 months. Emerging as one of breakthroughs for cancer therapy, immunotherapy has become an effective treatment modality after surgery, chemotherapy, radiotherapy, and targeted therapy. In this review, we have summarized the progresses of clinical development of immunotherapies for gastric cancer. Major advances with immune checkpoint inhibitors (ICIs) have started to change the clinical practice for gastric cancer treatment and prognosis. Additionally, combination therapies with other modalities, such as targeted therapies, are expected to push immunotherapies to front-line. In this review, the efficacy of ICIs and targeted therapy alone or combination with existing therapies gastric cancer treatment was described and the predictive value of biomarkers for immunotherapies in gastric cancer treatment is also discussed.",
+    "metadata": {
+      "pmid": "34403771",
+      "journal": "Biochimica et biophysica acta. Reviews on cancer",
+      "year": "2021"
+    }
+  },
+  {
+    "title": "Enhancing Cancer Immunotherapy Treatment Goals by Using Nanoparticle Delivery System.",
+    "abstract": "Recently, there has been an incredible increase in research about the abnormal growth of cells (neoplasm), focusing on the management, treatment and preventing reoccurrence. It has been understood that the natural defense system, composed of a variety of immune defensive cells, does not just limit its function in eliminating neoplastic cells, but also controls the growth and spread of tumor cells of different kinds to other parts of the body. Cancer immunotherapy, is a cancer treatment plan that educates the body's defensive system to forestall, control, and eliminate tumor cells. The effectiveness of immunotherapy is achieved, to its highest efficacy, by the use of nanoparticles (NPs) for precise and timely delivery of immunotherapies to specific targeted neoplasms, with less or no harm to the healthy cells. Immunotherapies have been affirmed in clinical trials as a cancer regimen for various types of cancers, the side effects resulting from imprecise and non-targeted conveyance is well managed with the use of nanoparticles. Nonetheless, we will concentrate on enhancing cancer immunotherapy approaches by the use of nanoparticles for the productivity of antitumor immunity. Nanoparticles will be presented and utilized as an objective immunotherapy delivery system for high exactness and are thus a promising methodology for cancer treatment.",
+    "metadata": {
+      "pmid": "33790556",
+      "journal": "International journal of nanomedicine",
+      "year": "2021"
+    }
+  },
+  {
+    "title": "Update on immunotherapy in the management of gallbladder cancer.",
+    "abstract": "Gallbladder cancer (GBC) is a relatively infrequent but highly lethal cancer with a poor prognosis. Management remains challenging and controversial, and most patients are diagnosed at an advanced stage. However, with the progressive advances in the use of immunotherapies, new treatment modalities are being implemented. In September 2022, the US FDA approved durvalumab (a PD-L1 inhibitor) in combination with chemotherapy for adult patients with locally advanced or metastatic GBC. This groundbreaking news is the first FDA approval for the use of immunotherapy in biliary tract cancers. This article reviews the newest advances and trials regarding immunotherapy for GBC.",
+    "metadata": {
+      "pmid": "36617963",
+      "journal": "Immunotherapy",
+      "year": "2023"
+    }
+  },
+  {
+    "title": "Effect of <i>Helicobacter Pylori</i> infection on immunotherapy for gastrointestinal cancer: a narrative review.",
+    "abstract": "Immunotherapy for gastrointestinal cancers has elicited considerable amount of attention as a viable therapeutic option for several cancer types. Gut microbiome as a whole plays a critical role in shaping immune responses and influencing cancer progression. Recent evidence suggests that <i>Helicobacter pylori</i> (<i>H. pylori</i>), may influence immunotherapy efficacy by modulating the tumor microenvironment. Infection with <i>H</i>. <i>pylori</i> is common as it affects approximately 50% of the global population and remains the leading risk factor for gastric cancer. Interestingly, recent clinical and preclinical data has associated <i>H. pylori</i> with colorectal cancer carcinogenesis. Gut microbiome appears to be a modulator of the relationship between the immune system, gastrointestinal cancer development and existing therapies. Infection with <i>H. pylori</i> may affect immunotherapy results in both gastroesophageal and colorectal cancer; favorable results were noticed in <i>H. pylori</i> positive patients with gastric cancer, while in colorectal cancer patients the pathogen seemed to impede immunotherapy's action. This article aims to review current data on the role of <i>H. pylori</i> in triggering gastric inflammation and cancer, as well as its potential involvement in colorectal cancer development. Additionally, it seeks to highlight the impact of <i>H. pylori</i> infection on the response to immunotherapy in gastrointestinal cancers.",
+    "metadata": {
+      "pmid": "40087147",
+      "journal": "Immunotherapy",
+      "year": "2025"
+    }
+  },
+  {
+    "title": "Immunotherapy in Bladder Cancer.",
+    "abstract": "With the advent of Bacille Calmette Guerin (BCG), bladder cancer was one of the earliest cancers where the concept of immunotherapy was utilized. While this is true, recent advances in the use of immunotherapy are enabling oncologists to expand the armamentarium for the treatment of bladder cancer. Unacceptable side effects and failure to produce a durable response with the use of chemotherapeutic agents in bladder cancer has led to the evaluation of more targeted and personalized approaches. Increased understanding of the underlying carcinogenesis of bladder cancer, coupled with the ability to engineer targeted agents implicated in bladder cancer associated pathways has provided new avenues for the management of this disease. Newer immunotherapeutic approaches have generated a great deal of interest in bladder cancer along with other diseases. In this article we will focus on various forms of immunotherapies that may have a therapeutic potential in bladder cancer. We will briefly review the current status of \"non-targeted\" immunotherapeutic agents like BCG, interferons and interleukins in bladder cancer. But the main focus of this article is to discuss the emerging role of \"targeted\" immunotherapeutic agents like cytotoxic T cell lymphocyte associated protein-4 blocking antibody and programmed death pathway blocking antibodies in localized or metastatic bladder cancer.",
+    "metadata": {
+      "pmid": "26177642",
+      "journal": "Current molecular pharmacology",
+      "year": "2016"
+    }
+  },
+  {
+    "title": "Gastric Cancer: Advances in Carcinogenesis Research and New Therapeutic Strategies.",
+    "abstract": "Gastric cancer's bad incidence, prognosis, cellular and molecular heterogeneity amongst others make this disease a major health issue worldwide. Understanding this affliction is a priority for proper patients' management and for the development of efficient therapeutical strategies. This review gives an overview of major scientific advances, made during the past 5-years, to improve the comprehension of gastric adenocarcinoma. A focus was made on the different actors of gastric carcinogenesis, including, <i>Helicobacter pylori</i> cancer stem cells, tumour microenvironment and microbiota. New and recent potential biomarkers were assessed as well as emerging therapeutical strategies involving cancer stem cells targeting as well as immunotherapy. Finally, recent experimental models to study this highly complex disease were discussed, highlighting the importance of gastric cancer understanding in the hard-fought struggle against cancer relapse, metastasis and bad prognosis.",
+    "metadata": {
+      "pmid": "33810350",
+      "journal": "International journal of molecular sciences",
+      "year": "2021"
+    }
+  },
+  {
+    "title": "Pediatric Cancer Immunotherapy: Opportunities and Challenges.",
+    "abstract": "Cancer immunotherapies, widely heralded as transformational for many adult cancer patients, are becoming viable options for selected subsets of pediatric cancer patients. Many therapies are currently being investigated, from immunomodulatory agents to adoptive cell therapy, bispecific T-cell engagers, oncolytic virotherapy, and checkpoint inhibition. One of the most exciting immunotherapies recently FDA approved is the use of CD19 chimeric antigen receptor T cells for pre-B-cell acute lymphoblastic leukemia. With this approval and others, immunotherapy for pediatric cancers is gaining traction. One of the caveats to many of these immunotherapies is the challenge of predictive biomarkers; determining which patients will respond to a given therapy is not yet possible. Much research is being focused on which biomarkers will be predictive and prognostic for these patients. Despite many benefits of immunotherapy, including less long-term side effects, some treatments are fraught with immediate side effects that range from mild to severe, although most are manageable. With few downsides and the potential for disease cures, immunotherapy in the pediatric population has the potential to move to the front-line of therapeutic options.",
+    "metadata": {
+      "pmid": "29948928",
+      "journal": "Paediatric drugs",
+      "year": "2018"
+    }
+  },
+  {
+    "title": "Revolutionizing cancer care strategies: immunotherapy, gene therapy, and molecular targeted therapy.",
+    "abstract": "Despite the availability of technological advances in traditional anti-cancer therapies, there is a need for more precise and targeted cancer treatment strategies. The wide-ranging shortfalls of conventional anticancer therapies such as systematic toxicity, compromised life quality, and limited to severe side effects are major areas of concern of conventional cancer treatment approaches. Owing to the expansion of knowledge and technological advancements in the field of cancer biology, more innovative and safe anti-cancerous approaches such as immune therapy, gene therapy and targeted therapy are rapidly evolving with the aim to address the limitations of conventional therapies. The concept of immunotherapy began with the capability of coley toxins to stimulate toll-like receptors of immune cells to provoke an immune response against cancers. With an in-depth understating of the molecular mechanisms of carcinogenesis and their relationship to disease prognosis, molecular targeted therapy approaches, that inhibit or stimulate specific cancer-promoting or cancer-inhibitory molecules respectively, have offered promising outcomes. In this review, we evaluate the achievement and challenges of these technically advanced therapies with the aim of presenting the overall progress and perspective of each approach.",
+    "metadata": {
+      "pmid": "38281269",
+      "journal": "Molecular biology reports",
+      "year": "2024"
+    }
+  },
+  {
+    "title": "Immunotherapy against cancer-related viruses.",
+    "abstract": "Approximately 12% of all cancers worldwide are associated with viral infections. To date, eight viruses have been shown to contribute to the development of human cancers, including Epstein-Barr virus (EBV), Hepatitis B and C viruses, and Human papilloma virus, among others. These DNA and RNA viruses produce oncogenic effects through distinct mechanisms. First, viruses may induce sustained disorders of host cell growth and survival through the genes they express, or may induce DNA damage response in host cells, which in turn increases host genome instability. Second, they may induce chronic inflammation and secondary tissue damage favoring the development of oncogenic processes in host cells. Viruses like HIV can create a more permissive environment for cancer development through immune inhibition, but we will focus on the previous two mechanisms in this review. Unlike traditional cancer therapies that cannot distinguish infected cells from non-infected cells, immunotherapies are uniquely equipped to target virus-associated malignancies. The targeting and functioning mechanisms associated with the immune response can be exploited to prevent viral infections by vaccination, and can also be used to treat infection before cancer establishment. Successes in using the immune system to eradicate established malignancy by selective recognition of virus-associated tumor cells are currently being reported. For example, numerous clinical trials of adoptive transfer of ex vivo generated virus-specific T cells have shown benefit even for established tumors in patients with EBV-associated malignancies. Additional studies in other virus-associated tumors have also been initiated and in this review we describe the current status of immunotherapy for virus-associated malignancies and discuss future prospects.",
+    "metadata": {
+      "pmid": "28008927",
+      "journal": "Cell research",
+      "year": "2017"
+    }
+  },
+  {
+    "title": "[Immunotherapy and bladder cancer].",
+    "abstract": "Immunotherapy as a treatment of solid malignancy is based on the activation of the immune system against tumor cells. Since 1976, intravesical instillation of Bacillus Calmette-Guérin (BCG) has been used widely for the treatment of non muscle invasive bladder cancer and is nowadays recommended by all scientific guidelines. New targeted systemic immunotherapies and particularly checkpoints inhibitors are now widely used in several different cancers and notably in onco-urology. Immune checkpoint molecule inhibitors have opened the possibility of treatments for cancers and there are already phase 2 and 3 trials running with or without BCG in localized, muscle invasive and metastatic bladder cancer.",
+    "metadata": {
+      "pmid": "30973136",
+      "journal": "Biologie aujourd'hui",
+      "year": "2018"
+    }
+  },
+  {
+    "title": "Transcriptional determinants of cancer immunotherapy response and resistance.",
+    "abstract": "The host immune response is a potent defense mechanism against cancer development and progression. To survive, cancer cells must develop mechanisms to evade the immune response. Based on this knowledge, a series of new therapies collectively referred to as immunotherapies have been developed and translated to the clinic for treating cancer patients. Although some cancer subtypes have shown strong clinical responses, including curative outcomes in some patients, immunotherapies have not worked as desired for some subtypes and forms of cancers. We provide an overview of the transcriptional mechanisms that drive the response and resistance to immunotherapies. We also discuss possible interventions to enhance the outcomes of immunotherapies by targeting dysregulated transcriptional networks in cancer cells.",
+    "metadata": {
+      "pmid": "35125331",
+      "journal": "Trends in cancer",
+      "year": "2022"
+    }
+  },
+  {
+    "title": "Adjuvant Immunotherapy in Microsatellite Instability-High Colon Cancer: A Literature Review on Efficacy, Challenges, and Future Directions.",
+    "abstract": "Colon cancer accounts for nearly 10% of all cancer diagnoses annually. Microsatellite instability-high (MSI-H) colon cancer is a particularly aggressive subtype of colon cancer that is known to have a significant number of genetic mutations. Microsatellite instability (MSI) refers to genetic hypermutability caused by the dysfunction of the DNA mismatch repair (<i>MMR</i>) system, which leads to errors in repetitive DNA sequences and is a hallmark of certain cancers, including MSI-H colon cancer. MSI-H colon cancer acts on the DNA mismatch repair system causing an accumulation of mutations in microsatellite regions of the DNA. These mutations have been linked with increased tumorigenesis and decreased response to conventional forms of chemotherapy for colon cancer. However, this increased tumor burden results in significant production of neoantigens which makes these tumors immunogenic and therefore perfect candidates for pairing with immunotherapy. As a result, adjuvant immunotherapy in MSI-H colon cancer has become a burgeoning field of research, and synthesizing information regarding the efficacy of these immunotherapies is the goal of this literature review. Pembrolizumab, a monoclonal antibody targeting programmed cell death protein 1 (<i>PD-1</i>), was among the first to receive approval for the treatment of MSI-H colon cancer and was observed to have significant efficacy versus traditional chemotherapy with statistically significant improvements in metrics such as progression-free survival (PFS), overall response (OR), and disease-free survival (DFS). Similarly, Nivolumab, another <i>PD-1</i> inhibitor, and the combination of nivolumab and ipilimumab (a cytotoxic T-lymphocyte-associated protein 4 (<i>CTLA-4</i>) inhibitor) were granted Food and Drug Administration (FDA) approval for the treatment of MSI-H colon cancer and have also shown the ability to outperform traditional chemotherapy with a higher overall response rate (ORR), mean PFS, and overall survival rates. Off-label uses of existing adjuvant immunotherapies such as Atezolizumab (a programmed death-ligand 1 (<i>PD-L1</i>) inhibitor) and Durvalumab (a <i>PD-L1</i> inhibitor) have shown promise with preliminary results showing higher DFS and recurrence-free survival but need further data collection. Emerging immunotherapy targets such as lymphocyte activation gene 3 (<i>LAG-3</i>) and T-cell immunoreceptor with immunoglobin and Immunoreceptor Tyrosine-based Inhibitory Motif domains (<i>TIGIT</i>) inhibitors show preliminary promise and may one day become a part of the approach to the treatment of MSI-H colon cancer. This review highlights current advancements, challenges, and emerging trends in the application of immunotherapy for MSI-H colon cancer, with a focus on improving patient outcomes.",
+    "metadata": {
+      "pmid": "40415356",
+      "journal": "Discovery medicine",
+      "year": "2025"
+    }
+  },
+  {
+    "title": "Cancer immunotherapy: Breakthrough or \"deja vu, all over again\"?",
+    "abstract": "From the application of Coley's toxin in the early 1900s to the present clinical trials using immune checkpoint regulatory inhibitors, the history of cancer immunotherapy has consisted of extremely high levels of enthusiasm after anecdotal case reports of enormous success, followed by decreasing levels of enthusiasm as the results of controlled clinical trials are available. In this review, this pattern will be documented for the various immunotherapeutic approaches over the years. The sole exception being vaccination against cancer causing viruses, which have already prevented thousands of cancers. We can only hope that the present high level of enthusiasm for the use of immune stimulation by removal of blocks to cancer immunity will be more productive than the incremental improvements using previous immunotherapies.",
+    "metadata": {
+      "pmid": "28639883",
+      "journal": "Tumour biology : the journal of the International Society for Oncodevelopmental Biology and Medicine",
+      "year": "2017"
+    }
+  },
+  {
+    "title": "Dendritic cells as orchestrators of anticancer immunity and immunotherapy.",
+    "abstract": "Dendritic cells (DCs) are a heterogeneous group of antigen-presenting innate immune cells that regulate adaptive immunity, including against cancer. Therefore, understanding the precise activities of DCs in tumours and patients with cancer is important. The classification of DC subsets has historically been based on ontogeny; however, single-cell analyses are now additionally revealing a diversity of functional states of DCs in cancer. DCs can promote the activation of potent antitumour T cells and immune responses via numerous mechanisms, although they can also be hijacked by tumour-mediated factors to contribute to immune tolerance and cancer progression. Consequently, DC activities are often key determinants of the efficacy of immunotherapies, including immune-checkpoint inhibitors. Potentiating the antitumour functions of DCs or using them as tools to orchestrate short-term and long-term anticancer immunity has immense but as-yet underexploited therapeutic potential. In this Review, we outline the nature and emerging complexity of DC states as well as their functions in regulating adaptive immunity across different cancer types. We also describe how DCs are required for the success of current immunotherapies and explore the inherent potential of targeting DCs for cancer therapy. We focus on novel insights on DCs derived from patients with different cancers, single-cell studies of DCs and their relevance to therapeutic strategies.",
+    "metadata": {
+      "pmid": "38326563",
+      "journal": "Nature reviews. Clinical oncology",
+      "year": "2024"
+    }
+  },
+  {
+    "title": "Critical Challenges in Cancer Immunotherapy and Cardiac Health.",
+    "abstract": "Cancer immunotherapy is based on immune checkpoint inhibitors (ICIs) and has brought a revolution in oncology with promising treatment possibilities for diverse cancers. Yet, immune-related adverse events (irAEs) frequently limit the clinical efficacy of ICIs, with cardiotoxicity representing a significant salient consequence. These ICI side-effects underscore the need for well-established models for the assessment of cardiac risk. This review proposes a risk evaluation strategy that uses biomarkers, non-invasive imaging, and individual patient data. The goal is to elucidate the mechanism through which immune-related adverse events affecting the heart might arise, and the need for predictive tools to better tailor treatment regimens to increase both safety and efficacy. Biomarkers play a vital role in the detection and prevention of heart-related side effects, which means adequate intervention while preserving therapeutic outcomes. Moreover, the study discusses the acknowledgement of novel treatment regimens and the ability of integration of artificial intelligence (AI) and machine learning (ML) to improve the assessment of risk. AI/ML tools are experts at synthesizing heterogeneous datasets to reveal patterns and risk factors, providing clinicians with powerful capabilities to enhance safety and efficacy. This paper aims to develop sound risk assessment models to enhance both the safety and efficacy of cancer immunotherapies by exploring various strategies and interactions in immunotherapy.",
+    "metadata": {
+      "pmid": "40277056",
+      "journal": "Current cardiology reviews",
+      "year": "2025"
+    }
+  },
+  {
+    "title": "Targeting metabolic pathways to counter cancer immunotherapy resistance.",
+    "abstract": "Immunotherapies have revolutionized the treatment of certain cancers, but challenges remain in overcoming immunotherapy resistance. Research shows that metabolic modulation of the tumor microenvironment can enhance antitumor immunity. Here, we discuss recent preclinical and clinical evidence for the efficacy of combining metabolic modifiers with immunotherapies. While this combination holds great promise, a few key areas must be addressed, which include identifying the effects of metabolic modifiers on immune cell metabolism, the putative biomarkers of therapeutic efficacy, the efficacy of modifiers on tumors harboring metabolic heterogeneity, and the potential development of resistance due to tumor reliance on alternative metabolic pathways. We propose solutions to these problems and posit that assessing these parameters is crucial for considering the potential of metabolic modifiers in sensitizing tumors to immunotherapies.",
+    "metadata": {
+      "pmid": "38876831",
+      "journal": "Trends in immunology",
+      "year": "2024"
+    }
+  },
+  {
+    "title": "Potentiating prostate cancer immunotherapy with oncolytic viruses.",
+    "abstract": "The clinical effectiveness of immunotherapies for prostate cancer remains subpar compared with that for other cancers. The goal of most immunotherapies is the activation of immune effectors, such as T cells and natural killer cells, as the presence of these activated mediators positively correlates with patient outcomes. Clinical evidence shows that prostate cancer is immunogenic, accessible to the immune system, and can be targeted by antitumour immune responses. However, owing to the detrimental effects of prostate-cancer-associated immunosuppression, even the newest immunotherapeutic approaches fail to initiate the clinically desired antitumour immune reaction. Oncolytic viruses, originally used for their preferential cancer-killing activity, are now being recognized for their ability to overturn cancer-associated immune evasion and promote otherwise absent antitumour immunity. This oncolytic-virus-induced subversion of tumour-associated immunosuppression can potentiate the effectiveness of current immunotherapeutics, including immune checkpoint inhibitors (for example, antibodies against programmed cell death protein 1 (PD1), programmed cell death 1 ligand 1 (PDL1), and cytotoxic T lymphocyte antigen 4 (CTLA4)) and chemotherapeutics that induce immunogenic cell death (for example, doxorubicin and oxaliplatin). Importantly, oncolytic-virus-induced antitumour immunity targets existing prostate cancer cells and also establishes long-term protection against future relapse. Hence, the strategic use of oncolytic viruses as monotherapies or in combination with current immunotherapies might result in the next breakthrough in prostate cancer immunotherapy.",
+    "metadata": {
+      "pmid": "29434366",
+      "journal": "Nature reviews. Urology",
+      "year": "2018"
+    }
+  },
+  {
+    "title": "Role of companion dogs in cancer immunotherapy development.",
+    "abstract": "Rodent models for evaluating new cancer immunotherapies often fail to fully recapitulate the complexity of immune interactions that occur in cancer patients. Companion dogs with spontaneously developing cancers more closely resemble humans immunologically than rodents. This resemblance results in part because their immune systems have been educated early by repeated vaccinations and viral and bacterial infections, with further sculpting later in life by tumors that typically take months to develop. Moreover, dogs possess all of the major leukocyte subsets present in humans, both in circulation and within tumor tissues. The major canine cancer models most relevant to evaluating new cancer immunotherapies include osteosarcoma, glioma, non-Hodgkin lymphoma, melanoma, uroepithelial cancer, and head and neck cancers. Each of these cancers recapitulates to varying degrees the genetics, histology, and biological behaviors of the human analogous cancers. Immune therapies under active investigation in companion dogs include chimeric antigen receptor T-cell therapies, myeloid cell-targeted therapies, radioimmunotherapy, and tumor vaccines. Results of these ongoing studies are expected to accelerate the translation to humans of promising therapy combinations, while also identifying approaches that are ineffective or associated with unacceptable immunological toxicities.",
+    "metadata": {
+      "pmid": "41169235",
+      "journal": "Journal of immunology (Baltimore, Md. : 1950)",
+      "year": "2025"
+    }
+  },
+  {
+    "title": "Immunotherapy in People With HIV and Cancer.",
+    "abstract": "HIV infection alters the natural history of several cancers, in large part due to its effect on the immune system. Immune function in people living with HIV may vary from normal to highly dysfunctional and is largely dependent on the timing of initiation (and continuation) of effective antiretroviral therapy (ART). An individual's level of immune function in turn affects their cancer risk, management, and outcomes. HIV-associated lymphocytopenia and immune dysregulation permit immune evasion of oncogenic viruses and premalignant lesions and are associated with inferior outcomes in people with established cancers. Various types of immunotherapy, including monoclonal antibodies, interferon, cytokines, immunomodulatory drugs, allogeneic hematopoietic stem cell transplant, and most importantly ART have shown efficacy in HIV-related cancer. Emerging data suggest that checkpoint inhibitors targeting the PD-1/PD-L1 pathway can be safe and effective in people with HIV and cancer. Furthermore, some cancer immunotherapies may also affect HIV persistence by influencing HIV latency and HIV-specific immunity. Studying immunotherapy in people with HIV and cancer will advance clinical care of all people living with HIV and presents a unique opportunity to gain insight into mechanisms for HIV eradication.",
+    "metadata": {
+      "pmid": "31555284",
+      "journal": "Frontiers in immunology",
+      "year": "2019"
+    }
+  },
+  {
+    "title": "Reprogramming Immune Cells for Enhanced Cancer Immunotherapy: Targets and Strategies.",
+    "abstract": "Cancer is one of the leading causes of death and a major public health problem all over the world. Immunotherapy is becoming a revolutionary clinical management for various cancer types. Restoration of aberrant immune surveillance on cancers has achieved markable progress in the past years by either <i>in vivo</i> or <i>ex vivo</i> engineering of the immune cells. Here, we summarized the central roles of immune cells in tumor progression and regression, and the existing and emerging strategies for different immune cell-based immunotherapies. In addition, the current challenges and the potential solutions in translating the immunotherapies into the clinic are also discussed.",
+    "metadata": {
+      "pmid": "33968014",
+      "journal": "Frontiers in immunology",
+      "year": "2021"
+    }
+  },
+  {
+    "title": "Enhancing Colorectal Cancer Immunotherapy: The Pivotal Role of Ferroptosis in Modulating the Tumor Microenvironment.",
+    "abstract": "Colorectal cancer (CRC) represents a significant challenge in oncology, with increasing incidence and mortality rates worldwide, particularly among younger adults. Despite advancements in treatment modalities, the urgent need for more effective therapies persists. Immunotherapy has emerged as a beacon of hope, offering the potential for improved outcomes and quality of life. This review delves into the critical interplay between ferroptosis, an iron-dependent form of regulated cell death, and immunotherapy within the CRC context. Ferroptosis's influence extends beyond tumor cell fate, reshaping the tumor microenvironment (TME) to enhance immunotherapy's efficacy. Investigations into Ferroptosis-related Genes (OFRGs) reveal their pivotal role in modulating immune cell infiltration and TME composition, closely correlating with tumor responsiveness to immunotherapy. The integration of ferroptosis inducers with immunotherapeutic strategies, particularly through novel approaches like ferrotherapy and targeted co-delivery systems, showcases promising avenues for augmenting treatment efficacy. Furthermore, the expression patterns of OFRGs offer novel prognostic tools, potentially guiding personalized and precision therapy in CRC. This review underscores the emerging paradigm of leveraging ferroptosis to bolster immunotherapy's impact, highlighting the need for further research to translate these insights into clinical advancements. Through a deeper understanding of the ferroptosis-immunotherapy nexus, new therapeutic strategies can be developed, promising enhanced efficacy and broader applicability in CRC treatment, ultimately improving patient outcomes and quality of life in the face of this formidable disease.",
+    "metadata": {
+      "pmid": "39273090",
+      "journal": "International journal of molecular sciences",
+      "year": "2024"
+    }
+  }
+]

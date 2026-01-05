@@ -99,7 +99,7 @@ class FileProcessor:
                     FileProcessor._display_processing_info(processing_info, summary)
             else:
                 processed_docs = await FileProcessor._process_raw_data(
-                    file_path, progress_bar, app_state.cache_dir
+                    file_path, progress_bar, app_state
                 )
 
             await app_state.main.process_documents(processed_docs)

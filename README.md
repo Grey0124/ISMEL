@@ -1,8 +1,3 @@
-# Medical Research Assistant: A Comprehensive RAG Pipeline for Knowledge Discovery
-
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/Chrisolande/Medical-Research-Assistant/blob/main/LICENSE)
-[![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/downloads/)
-[![wakatime](https://wakatime.com/badge/github/Chrisolande/Medical-Research-Assistant.svg)](https://wakatime.com/badge/github/Chrisolande/Medical-Research-Assistant)
 
 Medical research assistant is a Python-based project that implements a Retrieval Augmented Generation (RAG) pipeline. It's designed to process documents, build a knowledge graph, and utilize this graph along with vector search and reranking to answer queries based on the ingested information.
 
@@ -17,16 +12,12 @@ Medical research assistant is a Python-based project that implements a Retrieval
 - **Semantic Caching:** LLM response caching with configurable similarity thresholds using Langchain's SQLite and FAISS-backed cache.
 - **Modular Design:** Highly configurable via environment variables and extensible framework for knowledge discovery.
 
-## Demo
-
-[![Video Title](https://img.youtube.com/vi/euVsXqd9A5c/maxresdefault.jpg)](https://youtu.be/euVsXqd9A5c)
 
 ## Installation
 
 1. **Clone and setup:**
 
     ```bash
-    git clone https://github.com/Chrisolande/Medical-Research-Assistant.git
     cd medical_graph_rag
     python3 -m venv venv  # Python 3.11+ required
     source venv/bin/activate  # Windows: venv\Scripts\activate
@@ -99,15 +90,6 @@ Key settings include model names (`LLM_MODEL_NAME`, `EMBEDDING_MODEL_NAME`), pat
 ├── tests/
 └── uv.lock
 ```
-
-## Contributing
-
-1. Fork the repository and create a feature branch
-2. Install development dependencies: `uv sync --all-extras`
-3. Make your changes, following the project's style (black, isort)
-4. Write tests and update documentation as needed
-5. Set up pre-commit hooks: `pre-commit install`
-6. Submit a pull request with a clear description of your changes
 
 ## License
 
